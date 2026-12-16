@@ -1,0 +1,6 @@
+{
+  "name": "MonBudget",
+  "description": "Application de gestion de dépenses personnelles en FCFA avec suivi mensuel, filtres et graphiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
